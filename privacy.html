@@ -35,18 +35,28 @@
 <main>
 <h1>Moonpool — Privacy Policy</h1>
 <div class="meta">
-<p><strong>Effective date:</strong> July 17, 2026</p>
+<p><strong>Effective date:</strong> July 18, 2026</p>
 <p><strong>Provided by:</strong> Brad Hill</p>
 <p><strong>Contact:</strong> <a href="mailto:brad.hill@noctis.net">brad.hill@noctis.net</a></p>
 </div>
 
-<p>Moonpool (&ldquo;the app,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;) is a personal wellness journaling app for mood check-ins, journaling, gratitude notes, breathing exercises, movement logging, custom habit tracking, and optional AI-assisted reflections. We designed it to keep your data private. This policy explains what we collect, why, where it goes, and the choices you have.</p>
+<p>Moonpool (&ldquo;the app,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;) is a personal wellness journaling app for mood check-ins, journaling, gratitude notes, breathing exercises, movement logging, custom habit tracking, and optional AI-assisted reflections. This policy explains what we collect, why, where it goes, and the choices you have.</p>
+
+<p>The essentials:</p>
+
+<ul>
+<li><strong>Your data is yours.</strong> Synced data is isolated to your account with per-user access rules, protected with TLS in transit, and encrypted at rest.</li>
+<li><strong>AI never trains on you.</strong> Content sent for AI features is processed under Anthropic&rsquo;s commercial API terms, which do not permit using it to train models &mdash; and we never allow it to be used for advertising.</li>
+<li><strong>Nothing goes to AI until you say so.</strong> AI features are optional, disclosed before first use, and send content only for the requests you make.</li>
+<li><strong>Delete means delete.</strong> Deleting entries or your account removes them from our backend, not just your screen.</li>
+<li><strong>No ads, no tracking.</strong> No advertising SDKs, no cross-app tracking, no advertising identifier.</li>
+</ul>
 
 <p>We use two third-party SDKs &mdash; <strong>TelemetryDeck</strong> (anonymous product analytics) and <strong>Sentry</strong> (crash and error diagnostics) &mdash; described below. Neither receives your name, email, wellness content, or a stable identifier that could be used to track you. We do <strong>not</strong> use advertising SDKs, we do <strong>not</strong> track you across other apps or websites, and we do <strong>not</strong> use the Advertising Identifier (IDFA) or App Tracking Transparency tracking.</p>
 
 <h2>What we collect and why</h2>
 
-<p><strong>Your wellness content.</strong> Mood check-ins (including any emotion words you tag), journal entries, gratitude notes, breathing sessions, movement entries, and any custom habits you create. This is stored on your device. If you sign in, it also syncs to your private account on our backend so your devices stay in step; if you don&rsquo;t sign in, it never leaves your device except when you explicitly use an AI feature or export it yourself.</p>
+<p><strong>Your wellness content.</strong> Mood check-ins (including any emotion words you tag), journal entries, gratitude notes, breathing sessions, movement entries, and any custom habits you create. Your entries are saved on your device, and if you sign in they sync to your private account on our backend so your devices stay in step. If you don&rsquo;t sign in, nothing is synced; entries are sent off your device only for AI requests you make or exports you create.</p>
 
 <p><strong>Account information (only if you sign in).</strong> Signing in is optional. If you sign in with Sign in with Apple or an emailed one-time code, we receive your email address and an account identifier so we can create your account and sync your data across your devices. Sign in with Apple lets you choose to hide your email, in which case we receive Apple&rsquo;s private relay address.</p>
 
@@ -61,9 +71,9 @@
 <h2>Where your data is stored and who processes it</h2>
 
 <ul>
-<li><strong>On your device.</strong> Your entries live on your device by default. The app&rsquo;s AI conversation history and its &ldquo;memory&rdquo; notes about you also stay on your device only &mdash; they are never stored on our servers.</li>
-<li><strong>Our backend (Supabase, hosting/database).</strong> If you sign in, your entries sync to your private account, accessible only to you (enforced by per-user access rules and encrypted at rest by our infrastructure provider). If you don&rsquo;t sign in, your entries are not synced.</li>
-<li><strong>AI provider (Anthropic &mdash; the Claude API).</strong> When you use an AI feature, the app sends the content that feature needs to our backend, which forwards it to Anthropic&rsquo;s Claude API to generate your response. Depending on the feature, that can include the journal entry you&rsquo;re reflecting on, your recent mood, journal, gratitude, and movement data, your conversation messages, the app&rsquo;s on-device memory notes, and &mdash; if you&rsquo;ve set them &mdash; your first name and preferred language. In conversations, the AI can also look up your own synced entries (and only yours) to answer questions about your history. Our backend does not keep any of this content after your response is returned; it records only anonymous, aggregate token counts to monitor cost. Anthropic processes the content to produce your response under its commercial API terms, which do not permit it to be used to train Anthropic&rsquo;s models, and we do not permit it to be used for advertising.</li>
+<li><strong>On your device.</strong> Your entries are stored on your device, so the app works instantly and offline. Your AI conversation history is currently stored only on your device.</li>
+<li><strong>Our backend (Supabase, hosting/database).</strong> If you sign in, your entries &mdash; and the companion&rsquo;s &ldquo;memory&rdquo; notes about you &mdash; sync to your private account, accessible only to you (enforced by per-user access rules and encrypted at rest by our infrastructure provider). If you don&rsquo;t sign in, nothing is synced.</li>
+<li><strong>AI provider (Anthropic &mdash; the Claude API).</strong> When you use an AI feature, the app sends the content that feature needs to our backend, which forwards it to Anthropic&rsquo;s Claude API to generate your response. Depending on the feature, that can include the journal entry you&rsquo;re reflecting on, your recent mood, journal, gratitude, and movement data, your conversation messages, the app&rsquo;s memory notes about you, and &mdash; if you&rsquo;ve set them &mdash; your first name and preferred language. In conversations, the AI can also look up your own synced entries (and only yours) to answer questions about your history. Our backend does not keep any of this content after your response is returned; it records only anonymous, aggregate token counts to monitor cost. Anthropic processes the content to produce your response under its commercial API terms, which do not permit it to be used to train Anthropic&rsquo;s models, and we do not permit it to be used for advertising.</li>
 <li><strong>RevenueCat (subscription management)</strong> and <strong>Apple (Sign in with Apple, App Attest, in-app purchases).</strong></li>
 <li><strong>TelemetryDeck (anonymous product analytics)</strong> and <strong>Sentry (crash and error diagnostics).</strong> Both receive only anonymous, bounded technical data &mdash; no wellness content, email, or advertising identifier.</li>
 <li><strong>Apple Health (optional).</strong> If you turn on <strong>Save moods to Apple Health</strong> in Settings &rsaquo; Data, the app writes your mood check-ins as State of Mind samples into Apple Health on your device. We do not read Health data back into the app. You can turn this off at any time; existing Health samples stay until you remove them in the Health app.</li>
@@ -75,14 +85,18 @@
 
 <h2>AI features and your consent</h2>
 
-<p>AI features are optional. Before the first time you use one, the app shows a disclosure and asks you to continue; no wellness content is sent off your device for AI until you agree. You can stop using AI features at any time.</p>
+<p>AI features are optional. Before the first time you use one, the app shows a disclosure and asks you to continue; nothing is sent for AI processing until you agree, and content is sent only for the requests you make. You can stop using AI features at any time.</p>
+
+<h2>Not medical care</h2>
+
+<p>Moonpool is a companion for reflection &mdash; not therapy, medical care, or a substitute for professional help. The app and its AI companion do not diagnose, treat, or give medical advice. If you are in crisis or thinking about harming yourself, please reach out to a person: someone you trust, or a free, confidential helpline near you via <a href="https://findahelpline.com">findahelpline.com</a> (also linked in the app under Settings &rarr; About &rarr; Crisis resources).</p>
 
 <h2>Your choices and rights</h2>
 
 <ul>
 <li><strong>Export your data</strong> as a JSON backup from Settings &rarr; Data. The file is created on your device; nothing is uploaded.</li>
 <li><strong>Optionally save mood check-ins to Apple Health</strong> from Settings &rarr; Data (State of Mind). Off by default.</li>
-<li><strong>Delete all data on your device</strong> from Settings &rarr; Data.</li>
+<li><strong>Delete all your data</strong> from Settings &rarr; Data. This removes your entries, AI conversations, and companion memory from your device &mdash; and, if you&rsquo;re signed in, also deletes your synced entries and memory from your account on all your devices.</li>
 <li><strong>Sign out</strong> to stop syncing; or <strong>delete your account</strong> from the account screen, which removes your account, email, and all synced entries from our backend. Anonymous records that contain no personal data (aggregate AI token counts and the device-attestation keys used for anti-fraud) are not linked to your account and may persist.</li>
 <li>Manage or cancel your subscription through your Apple ID settings.</li>
 </ul>
@@ -91,7 +105,7 @@
 
 <h2>Data retention</h2>
 
-<p>On-device data is kept until you delete it or remove the app. Synced data is kept in your account until you delete the relevant entries or delete your account, at which point it is removed from our backend. Content sent for AI processing is not retained by our backend after your response is generated. Subscription-status records are kept while needed to operate the service.</p>
+<p>Data stored on your device is kept until you delete it or remove the app. Synced data is kept in your account until you delete the relevant entries or delete your account, at which point it is removed from our backend. Content sent for AI processing is not retained by our backend after your response is generated. Subscription-status records are kept while needed to operate the service.</p>
 
 <h2>Security</h2>
 
